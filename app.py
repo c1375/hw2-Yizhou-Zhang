@@ -6,10 +6,11 @@ Uses Google Gemini API to generate professional customer service responses.
 import json
 import os
 import sys
+import time
 from google import genai
 
 # --- Configuration ---
-MODEL_NAME = "gemini-2.5-flash"
+MODEL_NAME = "gemini-2.5-flash-lite"
 
 SYSTEM_PROMPT = """You are a professional customer support agent for an online e-commerce store called "ShopEasy".
 
@@ -68,7 +69,9 @@ def run_single(client, message):
 def run_eval(client, eval_set):
     """Run all evaluation cases and save results."""
     results = []
-    for case in eval_set:
+    for i, case in enumerate(eval_set):
+        if i > 0:
+            time.sleep(5)  # avoid rate limiting
         print(f"\n>>> Case {case['id']}: {case['scenario']} ({case['type']})")
         reply = run_single(client, case["customer_message"])
         results.append({
