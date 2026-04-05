@@ -35,4 +35,4 @@ python app.py
 - `report.md` - Final report
 
 ## Video Walkthrough
-[Video link will be added here]
+[Watch the demo video](https://youtu.be/XXclr4Tbh4o)
