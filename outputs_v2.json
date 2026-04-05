@@ -1,0 +1,37 @@
+[
+  {
+    "id": 1,
+    "scenario": "Return policy inquiry",
+    "type": "normal",
+    "customer_message": "Hi, I bought a pair of headphones from your store last week but they don't fit well. Can I return them? I still have the original box and receipt.",
+    "generated_reply": "Hi there,\n\nI understand it's disappointing when a new purchase doesn't quite meet expectations, especially with something like headphones. We're happy to help you with a return.\n\nTo assist you further with returning your headphones, please provide us with the following details:\n\n1.  Your order number for the headphones.\n2.  Confirmation that the headphones are in their original, unused condition, along with all accessories.\n\nOnce we have this information, we can review your request against our return policy and guide you through the next steps for sending the item back.\n\nBest regards,\nShopEasy Support"
+  },
+  {
+    "id": 2,
+    "scenario": "Shipping delay complaint",
+    "type": "normal",
+    "customer_message": "I ordered a laptop on March 20th and was told it would arrive by March 25th. It's now April 2nd and I still haven't received it. Order number is #ORD-88421. This is really frustrating.",
+    "generated_reply": "Hi there,\n\nI understand how frustrating it is when an order doesn't arrive by the expected date.\n\nThank you for providing your order number, #ORD-88421. I will immediately look into the status of your laptop shipment for you.\n\n1.  I will review the tracking information and internal notes associated with your order.\n2.  You can expect an update from me via email within the next 24 hours with more specific details regarding your delivery status.\n\nWe appreciate your patience as we investigate this for you.\n\nBest regards,\nShopEasy Support"
+  },
+  {
+    "id": 3,
+    "scenario": "Angry customer with profanity",
+    "type": "edge_case",
+    "customer_message": "This is absolute garbage!! I paid $200 for this piece of crap blender and it broke after TWO days! I want my money back NOW or I'm leaving a 1-star review everywhere. You people are scammers!",
+    "generated_reply": "Hi there,\n\nI understand how frustrating it must be to have a new blender break so quickly. I'm sorry to hear about this issue.\n\nTo help us resolve this for you promptly, please provide the following information:\n\n1.  Your order number for the blender.\n2.  A brief description of what happened when the blender broke.\n\nOnce we have these details, we can look into the best solution, whether it's a replacement or a refund, and guide you through the next steps. We're committed to ensuring you're satisfied with your purchase.\n\nBest regards,\nShopEasy Support"
+  },
+  {
+    "id": 4,
+    "scenario": "Multiple issues in one message",
+    "type": "edge_case",
+    "customer_message": "Hey, so I have a few things. First, I never got the discount code from my last purchase. Second, the shoes I ordered are the wrong size - I ordered 10 but got 9. And also, can you tell me if the blue jacket on your website comes in XL? Oh and when is your next sale?",
+    "generated_reply": "Hi there,\n\nI understand you have a few concerns, and I'm happy to help address each one.\n\n1.  **Discount Code:** To investigate the missing discount code from your last purchase, please provide the order number associated with that transaction.\n2.  **Wrong Size Shoes:** We're sorry to hear you received the wrong size shoes. Please reply with the order number for the shoes, and we'll guide you through the return or exchange process.\n3.  **Blue Jacket Availability:** For real-time stock information on the blue jacket in XL, please check the product page directly on our website.\n4.  **Next Sale:** We don't have specific dates for upcoming sales to share at this time. Please monitor our website or sign up for our newsletter for announcements.\n\nBest regards,\nShopEasy Support"
+  },
+  {
+    "id": 5,
+    "scenario": "Vague complaint with contradictory information",
+    "type": "likely_to_fail",
+    "customer_message": "I want a refund for the thing I bought. I think it was last month or maybe two months ago. It was either the wireless charger or the phone case, I'm not sure. I paid with my card but it might have been a gift card. I don't have the order number but I think my name should be enough to find it.",
+    "generated_reply": "Hi there,\n\nI understand you're looking to request a refund for a recent purchase, and I'm happy to help you with this.\n\nTo locate your order and process a refund, we'll need a bit more information. Please provide the following details:\n\n1.  The full name and email address used when placing the order.\n2.  The approximate date of purchase (e.g., specific month and year).\n3.  The exact item name (e.g., \"ShopEasy Wireless Charger Pro\" or \"ShopEasy Ultra-Slim Phone Case for [Phone Model]\").\n4.  The payment method used (e.g., Visa ending in 1234, or ShopEasy Gift Card).\n\nOnce we have these details, we can look up your order and guide you through the refund process.\n\nBest regards,\nShopEasy Support"
+  }
+]

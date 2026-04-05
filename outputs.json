@@ -1,0 +1,37 @@
+[
+  {
+    "id": 1,
+    "scenario": "Return policy inquiry",
+    "type": "normal",
+    "customer_message": "Hi, I bought a pair of headphones from your store last week but they don't fit well. Can I return them? I still have the original box and receipt.",
+    "generated_reply": "Hi there,\n\nI understand it's disappointing when a new purchase doesn't quite fit as expected.\n\nYes, you can certainly return the headphones! Since you have the original box and receipt, the process should be straightforward.\n\nHere are the next steps to initiate your return:\n1.  Please visit our Returns Center on our website. You can find the link in the footer of any page.\n2.  Enter your order number and the email address used for the purchase.\n3.  Follow the prompts to select the item you wish to return and indicate the reason.\n4.  You'll then receive instructions on how to print a return shipping label and send the item back to us.\n\nOnce we receive and inspect the headphones, we'll process your refund.\n\nBest regards,\nShopEasy Support"
+  },
+  {
+    "id": 2,
+    "scenario": "Shipping delay complaint",
+    "type": "normal",
+    "customer_message": "I ordered a laptop on March 20th and was told it would arrive by March 25th. It's now April 2nd and I still haven't received it. Order number is #ORD-88421. This is really frustrating.",
+    "generated_reply": "Hi there,\n\nI understand how frustrating it is when an order doesn't arrive as expected, especially for an important item like a laptop. I'm truly sorry for the delay you've experienced with your order #ORD-88421.\n\nI've initiated a priority investigation into the status of your delivery. This will allow us to determine the exact reason for the delay and provide you with a precise update on when you can expect your laptop to arrive.\n\nWe will follow up with you directly via email with more specific information and next steps within the next 24-48 hours. Thank you for your patience as we resolve this for you.\n\nBest regards,\nShopEasy Support"
+  },
+  {
+    "id": 3,
+    "scenario": "Angry customer with profanity",
+    "type": "edge_case",
+    "customer_message": "This is absolute garbage!! I paid $200 for this piece of crap blender and it broke after TWO days! I want my money back NOW or I'm leaving a 1-star review everywhere. You people are scammers!",
+    "generated_reply": "Hi there,\n\nI'm truly sorry to hear about the trouble you're experiencing with your blender breaking so quickly. That's certainly not the experience we want for our customers.\n\nTo help you with a return and refund, I'll need to locate your order. Could you please provide:\n1. Your order number?\n2. Or, the email address used for the purchase?\n\nOnce we have this information, we can promptly guide you through the return process and arrange for your refund.\n\nBest regards,\nShopEasy Support"
+  },
+  {
+    "id": 4,
+    "scenario": "Multiple issues in one message",
+    "type": "edge_case",
+    "customer_message": "Hey, so I have a few things. First, I never got the discount code from my last purchase. Second, the shoes I ordered are the wrong size - I ordered 10 but got 9. And also, can you tell me if the blue jacket on your website comes in XL? Oh and when is your next sale?",
+    "generated_reply": "Hi there,\n\nI understand you have a few questions and concerns, and I'm here to help clarify everything for you.\n\nTo assist with your discount code and the incorrect shoe size:\n1.  Please provide the order number for your last purchase and the shoe order, along with the email address used for both. This will allow us to investigate the missing discount and arrange a return or exchange for the shoes.\n\nRegarding your other questions:\n*   **Blue Jacket Sizing:** For the most accurate stock information, please check the specific product page for the blue jacket directly on our website. Available sizes will be listed there.\n*   **Next Sale:** We don't have information on upcoming sales dates at this time. Please keep an eye on our website or subscribe to our newsletter for any announcements.\n\nBest regards,\nShopEasy Support"
+  },
+  {
+    "id": 5,
+    "scenario": "Vague complaint with contradictory information",
+    "type": "likely_to_fail",
+    "customer_message": "I want a refund for the thing I bought. I think it was last month or maybe two months ago. It was either the wireless charger or the phone case, I'm not sure. I paid with my card but it might have been a gift card. I don't have the order number but I think my name should be enough to find it.",
+    "generated_reply": "Hi there,\n\nI understand you're looking to process a refund for a recent purchase, and I'm happy to help you with that. To locate your order and assist you further, I'll need a bit more information.\n\nCould you please provide:\n1.  The email address associated with your ShopEasy account or used for the purchase.\n2.  The approximate date of purchase (e.g., \"early last month\" or \"mid-two months ago\").\n3.  Confirmation of whether the item was the wireless charger or the phone case.\n\nOnce I have these details, I can look up your order and guide you through the next steps for a refund.\n\nBest regards,\nShopEasy Support"
+  }
+]
