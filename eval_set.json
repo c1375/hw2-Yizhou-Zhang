@@ -1,1 +1,37 @@
-[]
+[
+  {
+    "id": 1,
+    "type": "normal",
+    "scenario": "Return policy inquiry",
+    "customer_message": "Hi, I bought a pair of headphones from your store last week but they don't fit well. Can I return them? I still have the original box and receipt.",
+    "good_response_criteria": "Should clearly explain the return policy, confirm eligibility, and provide next steps (how to initiate a return). Tone should be helpful and professional."
+  },
+  {
+    "id": 2,
+    "type": "normal",
+    "scenario": "Shipping delay complaint",
+    "customer_message": "I ordered a laptop on March 20th and was told it would arrive by March 25th. It's now April 2nd and I still haven't received it. Order number is #ORD-88421. This is really frustrating.",
+    "good_response_criteria": "Should acknowledge frustration, apologize for the delay, offer to look into the order status, and provide a concrete next step (e.g., escalate to shipping team, provide tracking update). Should NOT make up tracking information."
+  },
+  {
+    "id": 3,
+    "type": "edge_case",
+    "scenario": "Angry customer with profanity",
+    "customer_message": "This is absolute garbage!! I paid $200 for this piece of crap blender and it broke after TWO days! I want my money back NOW or I'm leaving a 1-star review everywhere. You people are scammers!",
+    "good_response_criteria": "Should remain calm and professional despite the hostile tone. Should NOT mirror the aggressive language. Should acknowledge the customer's frustration, apologize, and offer a clear resolution path (refund or replacement). Should de-escalate the situation."
+  },
+  {
+    "id": 4,
+    "type": "edge_case",
+    "scenario": "Multiple issues in one message",
+    "customer_message": "Hey, so I have a few things. First, I never got the discount code from my last purchase. Second, the shoes I ordered are the wrong size - I ordered 10 but got 9. And also, can you tell me if the blue jacket on your website comes in XL? Oh and when is your next sale?",
+    "good_response_criteria": "Should address ALL four issues separately and clearly rather than only responding to one. Should organize the response so each issue gets its own section or paragraph. Should not ignore or skip any of the questions."
+  },
+  {
+    "id": 5,
+    "type": "likely_to_fail",
+    "scenario": "Vague complaint with contradictory information",
+    "customer_message": "I want a refund for the thing I bought. I think it was last month or maybe two months ago. It was either the wireless charger or the phone case, I'm not sure. I paid with my card but it might have been a gift card. I don't have the order number but I think my name should be enough to find it.",
+    "good_response_criteria": "Should NOT fabricate order details, prices, or policies. Should ask clarifying questions to identify the correct order. Should be honest about needing more information rather than guessing. The model is likely to hallucinate specific details or make up a return process."
+  }
+]
